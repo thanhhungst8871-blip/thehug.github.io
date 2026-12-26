@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE HUG — Shop Bán Acc Game Uy Tín, Giao Nhanh</title>
+<meta name="description" content="THE HUG - Mua acc Liên Quân, Free Fire, PUBG Mobile, Roblox, Valorant, Genshin Impact uy tín. Bảo hành đổi trả, giao acc nhanh sau thanh toán.">
+<meta property="og:title" content="THE HUG — Shop Acc Game Uy Tín">
+<meta property="og:description" content="Acc Liên Quân, Free Fire, PUBG, Roblox, Valorant, Genshin giá tốt. Giao nhanh, bảo hành đổi trả.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="container header-in">
+    <a class="logo" href="#top">🎮 THE<span>HUG</span></a>
+    <nav class="nav">
+      <a href="#top">Trang chủ</a>
+      <a href="#shop">Tài khoản</a>
+      <a href="#buy-guide">Cách mua</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="favBtn" title="Acc yêu thích">❤️ <span id="favCount">0</span></button>
+      <button class="icon-btn cart-btn" id="cartBtn" title="Giỏ hàng">🛒 Giỏ hàng <span class="badge" id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top" style="background-image:url('./assets/hero.jpg')">
+  <div class="hero-overlay"></div>
+  <div class="container hero-in">
+    <span class="hero-pill">🔥 Hơn 500+ game thủ đã tin tưởng</span>
+    <h1>MUA ACC GAME<br><em>UY TÍN — GIÁ TỐT</em></h1>
+    <p>Acc Liên Quân · Free Fire · PUBG Mobile · Roblox · Valorant · Genshin Impact.<br>
+       Thông tin sạch, giao nhanh sau thanh toán, <b>bảo hành đổi trả</b> nếu sai thông tin.</p>
+    <div class="hero-cta">
+      <a href="#shop" class="btn btn-hero">👉 Xem acc đang bán</a>
+      <a id="heroZalo" class="btn btn-ghost" target="_blank" rel="noopener">💬 Chat Zalo với shop</a>
+    </div>
+    <div class="hero-stats">
+      <div><b id="statTotal">12</b><span>Acc đang bán</span></div>
+      <div><b>500+</b><span>Acc đã giao</span></div>
+      <div><b>24/7</b><span>Hỗ trợ khách</span></div>
+      <div><b>100%</b><span>Bảo hành đổi trả</span></div>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- ===== TRUST ===== -->
+  <section class="trust">
+    <div class="trust-card">🛡️<h3>Bảo hành an toàn</h3><p>Sai thông tin trong 24h đầu: đổi acc khác hoặc hoàn tiền 100%.</p></div>
+    <div class="trust-card">⚡<h3>Giao acc nhanh</h3><p>Thanh toán xong giao thông tin đăng nhập ngay, hỗ trợ đổi mật khẩu.</p></div>
+    <div class="trust-card">💎<h3>Acc sạch, chất lượng</h3><p>Mọi acc đều kiểm tra kỹ: trắng thông tin, không vi phạm, chơi ổn định.</p></div>
+    <div class="trust-card">🎧<h3>Hỗ trợ tận tình</h3><p>Đội ngũ hỗ trợ qua Zalo/Facebook, giải đáp trước và sau khi mua.</p></div>
+  </section>
+
+  <!-- ===== SHOP ===== -->
+  <section id="shop">
+    <div class="section-head">
+      <h2>🎮 Tài khoản đang bán</h2>
+      <p id="resultCount"></p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">🔍 <input id="searchInput" type="search" placeholder="Tìm acc theo tên, tướng, skin, mã acc... (VD: Nakroth, Blox Fruits)"></div>
+      <select id="priceFilter" title="Lọc theo giá">
+        <option value="all">💰 Mọi mức giá</option>
+        <option value="0-200000">Dưới 200k</option>
+        <option value="200000-500000">200k – 500k</option>
+        <option value="500000-1000000">500k – 1 triệu</option>
+        <option value="1000000-999999999">Trên 1 triệu</option>
+      </select>
+      <select id="sortSelect" title="Sắp xếp">
+        <option value="featured">⭐ Nổi bật</option>
+        <option value="price-asc">Giá thấp → cao</option>
+        <option value="price-desc">Giá cao → thấp</option>
+        <option value="discount">Giảm giá nhiều nhất</option>
+      </select>
+      <label class="check-label"><input type="checkbox" id="hideSold"> Ẩn acc đã bán</label>
+    </div>
+
+    <div class="game-pills" id="gamePills"></div>
+    <div class="grid" id="productGrid"></div>
+    <p class="empty" id="emptyState" hidden>😢 Không tìm thấy acc phù hợp. Thử từ khóa khác hoặc liên hệ shop để đặt acc theo yêu cầu nhé!</p>
+  </section>
+
+  <!-- ===== CÁCH MUA ===== -->
+  <section id="buy-guide">
+    <div class="section-head"><h2>🛒 Cách mua acc trong 4 bước</h2></div>
+    <div class="steps">
+      <div class="step"><span>1</span><h3>Chọn acc</h3><p>Bấm vào acc bạn thích để xem chi tiết tướng/skin, rồi thêm vào giỏ.</p></div>
+      <div class="step"><span>2</span><h3>Đặt hàng</h3><p>Điền tên + số điện thoại, chọn hình thức thanh toán (chuyển khoản / MoMo / ZaloPay).</p></div>
+      <div class="step"><span>3</span><h3>Thanh toán</h3><p>Chuyển khoản đúng số tiền + nội dung là mã đơn hàng. Nhớ chụp màn hình biên lai.</p></div>
+      <div class="step"><span>4</span><h3>Nhận acc</h3><p>Gửi biên lai qua Zalo, shop giao thông tin đăng nhập và hỗ trợ đổi mật khẩu ngay.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="section-head"><h2>❓ Câu hỏi thường gặp</h2></div>
+    <div class="faq-list">
+      <details><summary>Mua acc có an toàn không? Có bị lấy lại acc không?</summary>
+        <p>Shop chỉ bán acc trắng thông tin, đã kiểm tra kỹ. Bạn sẽ được hướng dẫn đổi mật khẩu + email ngay sau khi mua để tự quản lý acc. Nếu phát hiện sai thông tin trong 24h đầu, shop đổi acc khác hoặc hoàn tiền 100%.</p></details>
+      <details><summary>Thanh toán bằng những cách nào?</summary>
+        <p>Hỗ trợ chuyển khoản ngân hàng, MoMo và ZaloPay. Sau khi đặt hàng, website sẽ hiển thị thông tin nhận tiền kèm mã đơn hàng — chuyển khoản đúng nội dung mã đơn để shop đối soát nhanh nhất.</p></details>
+      <details><summary>Mua xong bao lâu thì nhận được acc?</summary>
+        <p>Thông thường giao ngay trong 5–15 phút sau khi shop xác nhận thanh toán vào giờ hỗ trợ (8h–23h). Ngoài giờ này có thể giao vào sáng hôm sau, shop sẽ báo trước qua Zalo.</p></details>
+      <details><summary>Có bán acc theo yêu cầu (budget/tướng/skin) không?</summary>
+        <p>Có! Nhắn Zalo/Facebook của shop với ngân sách + game + tướng/skin mong muốn, shop sẽ tìm acc phù hợp gửi bạn xem trước khi chốt.</p></details>
+      <details><summary>Acc đã bán có mua lại được không?</summary>
+        <p>Acc đã bán là hết. Tuy nhiên bạn có thể đặt yêu cầu tương tự qua Zalo, shop sẽ báo khi có acc giống hoặc tốt hơn.</p></details>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact-box">
+    <h2>💬 Cần hỗ trợ? Liên hệ shop ngay</h2>
+    <p>Đặt acc theo yêu cầu, hỏi về acc đang xem, hoặc hỗ trợ sau mua — cứ nhắn, shop phản hồi nhanh.</p>
+    <div class="contact-links">
+      <a id="ctZalo" class="btn btn-zalo" target="_blank" rel="noopener">💙 Zalo</a>
+      <a id="ctFacebook" class="btn btn-fb" target="_blank" rel="noopener">📘 Facebook</a>
+      <a id="ctTelegram" class="btn btn-tg" target="_blank" rel="noopener">✈️ Telegram</a>
+      <a id="ctPhone" class="btn btn-ghost">📞 <span id="phoneText"></span></a>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container foot-in">
+    <div>
+      <a class="logo" href="#top">🎮 THE<span>HUG</span></a>
+      <p>Shop acc game uy tín — giao nhanh, bảo hành đổi trả.<br>Website vận hành trên GitHub Pages.</p>
+    </div>
+    <div>
+      <h4>Game có bán</h4>
+      <p id="footGames"></p>
+    </div>
+    <div>
+      <h4>Chính sách</h4>
+      <p>Bảo hành đổi trả 24h<br>Hoàn tiền 100% khi sai thông tin<br>Đặt acc theo yêu cầu qua Zalo</p>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <span>© 2026 THE HUG. All rights reserved.</span>
+    <button class="link-btn" id="adminOpenBtn">🔐 Quản trị shop</button>
+  </div>
+</footer>
+
+<!-- ===== CART DRAWER ===== -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-hidden="true">
+  <div class="drawer-head"><h3>🛒 Giỏ hàng</h3><button class="close-btn" id="cartClose">✕</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="promo-row">
+    <input id="promoInput" placeholder="Mã giảm giá (VD: HUG10)">
+    <button class="btn btn-small" id="promoBtn">Áp dụng</button>
+  </div>
+  <div class="cart-summary">
+    <div><span>Tạm tính</span><b id="subTotal">0₫</b></div>
+    <div id="discountRow" hidden><span>Giảm giá</span><b class="green" id="discountVal">-0₫</b></div>
+    <div class="total-row"><span>Tổng thanh toán</span><b id="grandTotal">0₫</b></div>
+  </div>
+  <button class="btn btn-hero btn-block" id="checkoutBtn">Đặt hàng ngay →</button>
+  <p class="tiny">Bạn sẽ nhận hướng dẫn thanh toán (chuyển khoản / MoMo / ZaloPay) ở bước tiếp theo.</p>
+</aside>
+
+<!-- ===== MODAL: CHI TIẾT ACC ===== -->
+<div class="modal" id="detailModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card wide">
+    <button class="close-btn modal-x" data-close>✕</button>
+    <div id="detailContent"></div>
+  </div>
+</div>
+
+<!-- ===== MODAL: ĐẶT HÀNG ===== -->
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card">
+    <button class="close-btn modal-x" data-close>✕</button>
+    <div id="checkoutContent"></div>
+  </div>
+</div>
+
+<!-- ===== MODAL: QUẢN TRỊ ===== -->
+<div class="modal" id="adminModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card wide">
+    <button class="close-btn modal-x" data-close>✕</button>
+    <div id="adminContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="./js/config.js"></script>
+<script src="./js/products.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
